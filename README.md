@@ -1,6 +1,6 @@
 ## TYPECHO文字博客主题：OneBlog 一款简约清新文艺的写作记录类单栏主题
 
-<a href="https://oneblog.023.me"><img src="static/img/black.svg" alt="oneblog" width="180"></a>
+<a href="https://oneblog.im"><img src="static/img/black.svg" alt="oneblog" width="180"></a>
 
 ### 项目简介
 
@@ -34,9 +34,7 @@ OneBlog，一个博客，再无其他。本主题基于Typecho，设计初衷是
 
 ### 使用文档
 
-主题官网：[oneblog.023.me](https://oneblog.023.me)
-
-合作论坛：[litebbs.com](https://litebbs.com)
+主题官网：[oneblog.im](https://oneblog.im)
 
 ### 版权声明
 
@@ -52,7 +50,7 @@ OneBlog，一个博客，再无其他。本主题基于Typecho，设计初衷是
 
 ### 主题预览
 
-更多功能模块的演示请访问主题官网了解：[oneblog.023.me](https://oneblog.023.me)
+更多功能模块的演示请访问主题官网了解：[oneblog.im](https://oneblog.im)
 
 <img src="screenshot.png" alt="主题预览" />
 
